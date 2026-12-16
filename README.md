@@ -61,5 +61,7 @@ loader or other mods.
 - The ring announcer doesn't get scared: the game has no reaction for them.
 - On a turned side table, dragging the opponent there and smashing them still lines up as if
   the table weren't turned.
-- When the game gets updated, BoothSwap does nothing until a new version comes out.
+- When the game gets updated, BoothSwap looks for what it needs by itself. If a part is missing,
+  only that part turns off; if it can't find what it needs at all, it stays off until a new
+  version comes out, and BoothLab says so.
 - This is a beta. If something goes wrong, share `plugins\boothswap.log`.
